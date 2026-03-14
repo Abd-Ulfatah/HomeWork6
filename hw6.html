@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="vemewport" content="wemdth=devemce-wemdth, emnemtemal-scale=1.0">
+    <meta name="descremptemon" content="the Web Page Contant New News OF Jordan.">
+    <title>Log In | Abd-Ulfatah Malas</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .main {
+            background: url(./backgroundLogin.jpeg) center/cover no-repeat;
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+
+        }
+
+        .form-login {
+            width: 350px;
+            height: auto;
+            background-color: rgb(189, 197, 204, 0.6);
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        input {
+            padding: 15px;
+            margin: 5px 20px;
+            border: none;
+            background-color: rgba(230, 233, 235, 0.5);
+            border-radius: 10px;
+            outline: none;
+        }
+
+        input[type="submit"] {
+            padding: 15px;
+            margin: 5px 20px;
+            border: none;
+            background-color: darkgreen;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 1s;
+        }
+        input[type="submit"]:hover {
+            background-color: rgb(204, 94, 21);
+            
+        }
+
+        h1 {
+            text-align: center;
+            padding-top: 80px;
+            padding-bottom: 30px;
+        }
+
+        .dita {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+        }
+
+        .options {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 14px;
+            margin-top: 5px;
+            margin-right: 20px;
+            margin-bottom: 35px;
+
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <div class="main">
+        <form class="form-login">
+            <h1>Account Login</h1>
+            <input type="text" placeholder="user name">
+            <input type="password" placeholder="password">
+            <input type="submit" value="LOGIN">
+            <div class="options">
+                <label>
+                    <input type="checkbox" >remember me
+                </label>
+
+                <a href="#">Forgot Password?</a>
+            </div>
+
+
+        </form>
+    </div>
+</body>
+
+</html
